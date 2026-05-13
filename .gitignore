@@ -216,3 +216,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# DICOM & données médicales
+data/raw/
+data/dicom/
+*.dcm
+
+# Modèles
+*.pt
+*.pth
+*.h5
+
+# Logs
+*.log
